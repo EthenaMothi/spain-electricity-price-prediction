@@ -4,6 +4,8 @@
 # ==============================================================================
 
 # 0. HOUSEKEEPING & LIBRARIES --------------------------------------------------
+# Data files (12 raw ENTSO-E CSVs) can be found at: [paste your link here]
+# Place them inside a "data/" subfolder before running this script.
 rm(list = ls())
 
 # Set your working directory to the unzipped project folder containing "data/":
