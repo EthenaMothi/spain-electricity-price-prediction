@@ -15,5 +15,6 @@ A supervised learning pipeline in R modeling hourly day-ahead electricity spot p
 
 ## How to Run
 1. Install required R packages:
+2. **Note on Data Files:** The raw ENTSO-E CSV files are not included in this repository due to file size. You can download them from [ENTSO-E Transparency Platform](https://transparency.entsoe.eu/) (or paste your Drive/Dropbox link here) and place them inside a `data/` subfolder.
    ```r
    install.packages(c("tidyverse", "lubridate", "janitor", "glmnet", "ranger"))
